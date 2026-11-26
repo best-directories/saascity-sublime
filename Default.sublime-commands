@@ -1,0 +1,22 @@
+[
+	{
+		"caption": "SaaSCity: Check Homepage Launch Readiness",
+		"command": "saascity_check_launch_readiness"
+	},
+	{
+		"caption": "SaaSCity: Recommend Free & Dofollow Launch Directories",
+		"command": "saascity_recommend_directories"
+	},
+	{
+		"caption": "SaaSCity: Verify Featured Badge on URL",
+		"command": "saascity_check_badge"
+	},
+	{
+		"caption": "Preferences: SaaSCity Settings",
+		"command": "edit_settings",
+		"args": {
+			"base_file": "${packages}/SaaSCity Launch Readiness/SaaSCity.sublime-settings",
+			"default": "{\n\t\"$0\"\n}\n"
+		}
+	}
+]

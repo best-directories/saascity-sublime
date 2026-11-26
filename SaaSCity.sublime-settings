@@ -1,0 +1,10 @@
+{
+	// Base URL for the SaaSCity keyless MCP server.
+	"api_base_url": "https://saascity.io",
+
+	// Default homepage URL pre-filled in launch readiness & badge prompts.
+	"default_url": "https://",
+
+	// Request timeout in seconds.
+	"timeout_seconds": 30
+}
